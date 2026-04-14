@@ -128,15 +128,16 @@ Design   : Approche minimaliste, fond blanc, typographie Inter
 9. LANCEMENT DU PROJET
 ------------------------
 1. Installer les dépendances backend (si nécessaire) :
-   cd backend
+   cd backend/backend
    npm install
 
 2. Lancer le serveur API :
-   cd backend
+   cd backend/backend
    node mock-server.js
 
 3. Lancer un serveur HTTP pour le frontend :
-   cd ../frontend
+   ouvrir un nv terminal
+   cd frontend
    python -m http.server 8080
 
 4. Ouvrir http://localhost:8080 dans le navigateur
