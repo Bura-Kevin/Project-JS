@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Orinoco - Détail du produit. Personnalisez votre article avant de l'ajouter au panier.">
+  <title>Orinoco | Détail du produit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="logo" id="logo-link">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">Orinoco</span>
+      </a>
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="nav-link" id="nav-home">Accueil</a>
+        <a href="cart.html" class="nav-link" id="nav-cart">
+          Panier
+          <span class="cart-badge" id="cart-badge">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="product-detail-section" id="product-detail-section">
+    <div class="container">
+      <!-- Indicateur de chargement -->
+      <div class="loader" id="loader">
+        <div class="loader-spinner"></div>
+        <p class="loader-text">Chargement du produit...</p>
+      </div>
+      <div class="error-message" id="error-message" style="display:none;">
+        <p>❌ Produit introuvable. Veuillez revenir à l'accueil.</p>
+        <a href="index.html" class="btn btn-primary">Retour à l'accueil</a>
+      </div>
+      <div class="product-detail" id="product-detail" style="display:none;">
+        <div class="product-detail-image-wrapper">
+          <img src="" alt="" class="product-detail-image" id="product-image">
+        </div>
+        <div class="product-detail-info">
+          <a href="index.html" class="back-link" id="back-link">← Retour aux produits</a>
+          <h1 class="product-detail-name" id="product-name"></h1>
+          <p class="product-detail-price" id="product-price"></p>
+          <p class="product-detail-description" id="product-description"></p>
+
+          <div class="customization-section" id="customization-section">
+            <label class="customization-label" for="product-option" id="option-label">Option :</label>
+            <select class="customization-select" id="product-option">
+              <!-- Options remplies dynamiquement -->
+            </select>
+            <p class="customization-note">
+              <span class="note-icon">ℹ️</span>
+              Cette option de personnalisation est strictement locale et ne sera pas envoyée au serveur.
+            </p>
+          </div>
+
+          <div class="quantity-section" id="quantity-section">
+            <label class="quantity-label" for="product-quantity">Quantité :</label>
+            <div class="quantity-controls">
+              <button class="qty-btn" id="qty-minus" type="button">−</button>
+              <input type="number" class="qty-input" id="product-quantity" value="1" min="1" max="10">
+              <button class="qty-btn" id="qty-plus" type="button">+</button>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-add-cart" id="add-to-cart-btn" type="button">
+            🛒 Ajouter au panier
+          </button>
+
+          <div class="add-confirmation" id="add-confirmation" style="display:none;">
+            ✅ Produit ajouté au panier avec succès !
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <p class="footer-text">© 2026 Orinoco — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <script src="js/product.js"></script>
+</body>
+</html>

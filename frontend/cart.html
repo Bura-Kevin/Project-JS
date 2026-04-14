@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Orinoco - Votre panier. Vérifiez vos articles et passez commande.">
+  <title>Orinoco | Panier</title>
+  <!-- Google Fonts : Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="logo" id="logo-link">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">Orinoco</span>
+      </a>
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="nav-link" id="nav-home">Accueil</a>
+        <a href="cart.html" class="nav-link active" id="nav-cart">
+          Panier
+          <span class="cart-badge" id="cart-badge">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cart-section" id="cart-section">
+    <div class="container">
+      <h1 class="page-title">Votre <span class="gradient-text">Panier</span></h1>
+
+      
+      <div class="empty-cart" id="empty-cart" style="display:none;">
+        <div class="empty-cart-icon">🛒</div>
+        <p class="empty-cart-text">Votre panier est vide</p>
+        <a href="index.html" class="btn btn-primary">Découvrir nos produits</a>
+      </div>
+
+      
+      <div class="cart-content" id="cart-content" style="display:none;">
+        <!-- Liste des articles du panier -->
+        <div class="cart-items" id="cart-items">
+        </div>
+
+        <div class="cart-summary" id="cart-summary">
+          <div class="summary-card">
+            <h2 class="summary-title">Résumé de la commande</h2>
+            <div class="summary-row">
+              <span>Nombre d'articles</span>
+              <span id="total-items">0</span>
+            </div>
+            <div class="summary-row summary-total">
+              <span>Total</span>
+              <span id="total-price">0,00 €</span>
+            </div>
+          </div>
+        </div>
+
+        <!--FORMULAIRE DE COMMANDE-->
+        <div class="order-form-section" id="order-form-section">
+          <h2 class="form-title">Informations de <span class="gradient-text">livraison</span></h2>
+          <form class="order-form" id="order-form" novalidate>
+
+            
+            <div class="form-group" id="group-firstName">
+              <label for="firstName" class="form-label">Prénom *</label>
+              <input type="text" class="form-input" id="firstName" name="firstName"
+                     placeholder="Entrez votre prénom" required>
+              <span class="form-error" id="error-firstName"></span>
+            </div>
+
+            
+            <div class="form-group" id="group-lastName">
+              <label for="lastName" class="form-label">Nom *</label>
+              <input type="text" class="form-input" id="lastName" name="lastName"
+                     placeholder="Entrez votre nom" required>
+              <span class="form-error" id="error-lastName"></span>
+            </div>
+
+            <div class="form-group" id="group-address">
+              <label for="address" class="form-label">Adresse *</label>
+              <input type="text" class="form-input" id="address" name="address"
+                     placeholder="Entrez votre adresse" required>
+              <span class="form-error" id="error-address"></span>
+            </div>
+
+            <div class="form-group" id="group-city">
+              <label for="city" class="form-label">Ville *</label>
+              <input type="text" class="form-input" id="city" name="city"
+                     placeholder="Entrez votre ville" required>
+              <span class="form-error" id="error-city"></span>
+            </div>
+
+            <div class="form-group" id="group-email">
+              <label for="email" class="form-label">Email *</label>
+              <input type="email" class="form-input" id="email" name="email"
+                     placeholder="exemple@email.com" required>
+              <span class="form-error" id="error-email"></span>
+            </div>
+
+            <div class="form-global-error" id="form-global-error" style="display:none;">
+              Veuillez corriger les erreurs ci-dessus avant de valider.
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-order" id="order-btn">
+              ✨ Passer la commande
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <p class="footer-text">© 2026 Orinoco — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <!--page panier -->
+  <script src="js/cart.js"></script>
+</body>
+</html>

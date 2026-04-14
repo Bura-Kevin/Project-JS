@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Orinoco - Confirmation de votre commande. Merci pour votre achat !">
+  <title>Orinoco | Confirmation de commande</title>
+  <!-- Google Fonts : Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="logo" id="logo-link">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">Orinoco</span>
+      </a>
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="nav-link" id="nav-home">Accueil</a>
+        <a href="cart.html" class="nav-link" id="nav-cart">
+          Panier
+          <span class="cart-badge" id="cart-badge">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="confirmation-section" id="confirmation-section">
+    <div class="container">
+      <div class="confirmation-card" id="confirmation-card">
+        <div class="success-icon" id="success-icon">
+          <svg viewBox="0 0 52 52" class="checkmark-svg">
+            <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+            <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+          </svg>
+        </div>
+
+        <h1 class="confirmation-title">Commande <span class="gradient-text">confirmée</span> !</h1>
+        <p class="confirmation-subtitle">Merci pour votre achat chez Orinoco</p>
+
+        <div class="order-info">
+          <div class="order-info-row">
+            <span class="order-info-label">Identifiant de commande</span>
+            <span class="order-info-value" id="order-id">—</span>
+          </div>
+          <div class="order-info-row">
+            <span class="order-info-label">Prix total</span>
+            <span class="order-info-value order-total" id="order-total">—</span>
+          </div>
+        </div>
+
+        <div class="email-notification" id="email-notification" style="display:none;">
+          <div class="email-notification-icon">📧</div>
+          <p class="email-notification-text">
+            Un email de confirmation a été envoyé à <strong id="email-dest"></strong>
+          </p>
+        </div>
+
+        <a href="index.html" class="btn btn-primary" id="back-home-btn">
+          Retour à l'accueil
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <p class="footer-text">© 2026 Orinoco — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <script src="js/confirmation.js"></script>
+</body>
+</html>

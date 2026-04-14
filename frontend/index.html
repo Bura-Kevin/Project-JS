@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Orinoco - Boutique en ligne proposant des caméras, peluches et meubles de qualité. Découvrez notre catalogue complet.">
+  <title>Orinoco | Boutique en ligne</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <!-- Logo et nom de la marque -->
+      <a href="index.html" class="logo" id="logo-link">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">Orinoco</span>
+      </a>
+      <nav class="main-nav" id="main-nav">
+        <a href="index.html" class="nav-link active" id="nav-home">Accueil</a>
+        <a href="cart.html" class="nav-link" id="nav-cart">
+          Panier
+          <span class="cart-badge" id="cart-badge">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-section" id="hero-section">
+    <div class="hero-content">
+      <h1 class="hero-title">Bienvenue chez <span class="gradient-text">Orinoco</span></h1>
+      <p class="hero-subtitle">Découvrez notre sélection exclusive de caméras, peluches et meubles artisanaux</p>
+    </div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+  </section>
+
+  <section class="filter-section" id="filter-section">
+    <div class="container">
+      <div class="filter-buttons">
+        <button class="filter-btn active" id="filter-all" data-category="all">Tous</button>
+        <button class="filter-btn" id="filter-cameras" data-category="cameras">📷 Caméras</button>
+        <button class="filter-btn" id="filter-teddies" data-category="teddies">🧸 Peluches</button>
+        <button class="filter-btn" id="filter-furniture" data-category="furniture">🪑 Meubles</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="products-section" id="products-section">
+    <div class="container">
+      <div class="loader" id="loader">
+        <div class="loader-spinner"></div>
+        <p class="loader-text">Chargement des produits...</p>
+      </div>
+      <div class="error-message" id="error-message" style="display:none;">
+        <p>❌ Une erreur est survenue lors du chargement des produits. Veuillez réessayer.</p>
+        <button class="btn btn-primary" id="retry-btn" onclick="loadAllProducts()">Réessayer</button>
+      </div>
+      <div class="products-grid" id="products-grid"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <p class="footer-text">© 2026 Orinoco — Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
